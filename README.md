@@ -1,0 +1,2 @@
+# deepshafminer
+its a game
