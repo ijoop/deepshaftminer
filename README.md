@@ -1,2 +1,2 @@
-# deepshafminer
+# deepshatminer
 its a game
